@@ -1,0 +1,10 @@
+[
+  {"question": "How many days of paid annual leave do employees get?", "expected_filename": "company_policy.md", "expected_substrings": ["24 days of paid annual leave"]},
+  {"question": "How quickly must a lost laptop be reported?", "expected_filename": "company_policy.md", "expected_substrings": ["within 2 hours"]},
+  {"question": "What is the minimum password length?", "expected_filename": "company_policy.md", "expected_substrings": ["at least 14 characters"]},
+  {"question": "How many days per week can employees work remotely?", "expected_filename": "company_policy.md", "expected_substrings": ["up to 3 days per week"]},
+  {"question": "What is the yearly learning budget for each employee?", "expected_filename": "company_policy.md", "expected_substrings": ["Rs 40,000"]},
+  {"question": "By when do I need to submit an expense claim?", "expected_filename": "company_policy.md", "expected_substrings": ["within 30 days of the expense date"]},
+  {"question": "How long is the notice period after confirmation?", "expected_filename": "company_policy.md", "expected_substrings": ["60 days"]},
+  {"question": "When are performance reviews conducted?", "expected_filename": "company_policy.md", "expected_substrings": ["April and October"]}
+]

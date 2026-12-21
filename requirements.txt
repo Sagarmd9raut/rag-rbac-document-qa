@@ -1,0 +1,9 @@
+# Tip: install the CPU-only PyTorch build first to save ~2 GB of disk:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+Flask>=3.0,<4.0
+python-dotenv>=1.0
+pypdf>=4.0
+numpy>=1.26
+sentence-transformers>=3.0
+requests>=2.31
+gunicorn>=22.0
